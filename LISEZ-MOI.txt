@@ -1,0 +1,28 @@
+# CHANGE · Application de musculation
+
+## Installation sur iPhone
+1. Décompresse `CHANGE-iPhone.zip`.
+2. Héberge le contenu du dossier sur un site HTTPS (GitHub Pages fonctionne).
+   - Crée un dépôt GitHub, ajoute les 4 fichiers du dossier à la racine.
+   - Dans Settings → Pages, active le déploiement depuis la branche principale / root.
+   - Attends l'adresse HTTPS fournie par GitHub Pages.
+3. Sur l'iPhone, ouvre cette adresse dans Safari.
+4. Appuie sur Partager → Sur l'écran d'accueil → Ajouter.
+5. Ouvre CHANGE depuis son icône. Les données sont enregistrées localement dans Safari / l'application web.
+
+## Rappel à l'arrivée
+Dans Raccourcis → Automatisation → Arriver → choisir le domicile → Exécuter immédiatement.
+Ajoute une notification avec le texte « CHANGE : ouvre ton planning et lance ta séance du jour », puis l'action Ouvrir l'URL avec l'adresse HTTPS de ton application.
+iOS ne permet pas à une PWA de détecter seule l'arrivée à domicile en arrière-plan. L'automatisation Raccourcis est donc nécessaire.
+
+## Données
+- Le planning, le poids et l'historique restent sur l'appareil via localStorage.
+- Utilise Progrès → Exporter mes données pour garder une sauvegarde JSON.
+- Effacer les données du site dans Safari peut supprimer les données locales.
+
+## Fichiers
+- index.html : interface
+- app.js : logique, planning, séances, chrono, historique
+- manifest.webmanifest : installation PWA
+- sw.js : cache hors ligne
+- icon.svg : icône
